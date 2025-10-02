@@ -6,7 +6,7 @@ ShopHub is a fully functional **ecommerce website** built with **React + Vite**,
 
 # Live Preview
 
-View on vercel:
+View on vercel: [https://shophub-ecommerce-azure.vercel.app/]
 
 ## ✨ Features
 
